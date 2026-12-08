@@ -8,7 +8,7 @@ require (
 	github.com/oapi-codegen/runtime v1.9.1
 	github.com/stretchr/testify v1.12.1
 	github.com/tdrn-org/go-cache v0.1.9
-	github.com/tdrn-org/go-config-toml v0.1.1
+	github.com/tdrn-org/go-config-toml v0.1.2
 	github.com/tdrn-org/go-trace v0.0.2
 	github.com/twelvedata/twelvedata-go v1.0.14
 	go.opentelemetry.io/otel v1.47.0
