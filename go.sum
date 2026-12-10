@@ -67,8 +67,8 @@ github.com/stretchr/objx v0.1.0/go.mod h1:HFkY916IF+rwdDfMAkV7OtwuqBVzrE8GR6GFx+
 github.com/stretchr/testify v1.3.0/go.mod h1:M5WIy9Dh21IEIfnGCwXGc5bZfKNJtfHm1UVUgZn+9EI=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
-github.com/tdrn-org/go-cache v0.1.9 h1:x3ue3Rdq/3U8vMMLxwKE/dMEFtQf6+Pqx7gXbwccugU=
-github.com/tdrn-org/go-cache v0.1.9/go.mod h1:68NqmxBIOLxMKboVlh6GuTPkWtEqyAQbcDrd8/iqIRg=
+github.com/tdrn-org/go-cache v0.1.10 h1:ah+s7wPtNUDfLLIr+uFuTd6yZQaEG56k6XEEqpC7w4E=
+github.com/tdrn-org/go-cache v0.1.10/go.mod h1:gxOlZEjzl0941j4s3RLPonOTGCB7nGuWL3VFa1Kd7Fo=
 github.com/tdrn-org/go-config-toml v0.1.2 h1:wYlQQbpV00ogFqHx7OAud7GfRcWUru3Rj7Hk+5i/+qE=
 github.com/tdrn-org/go-config-toml v0.1.2/go.mod h1:PrFLDUeQytFu5X+iDLXu7H7t3YCq20yOgHBQEObmrhc=
 github.com/tdrn-org/go-trace v0.0.2 h1:Kt8/SKARPZxBQgB6C1QkDWT1R9+pvDE9+oQ+1v9xbsc=
